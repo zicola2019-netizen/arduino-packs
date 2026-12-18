@@ -22,6 +22,7 @@
     background:var(--card);border:1px solid var(--line);border-radius:18px;
     padding:22px 20px;margin-top:18px;box-shadow:0 1px 2px rgba(16,24,40,.04);
   }
+  .offer-badge{background:#fdf5e3;color:var(--warn);margin-inline-start:6px}
   .badge{
     display:inline-block;background:var(--accent-soft);color:var(--accent);
     border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;margin-bottom:12px;
@@ -41,6 +42,9 @@
   .fact:last-child{border-bottom:0}
   .fact .k{color:var(--muted)}
   .fact .v{font-weight:600;text-align:left}
+  .fact .v s{color:var(--muted);font-weight:400;font-size:14px;margin-inline-start:6px}
+  .offer{margin:12px 0 0;background:#f2f6ff;border:1px solid #d8e3fb;border-radius:12px;padding:10px 14px;font-size:15px;color:#26406e}
+  .offer b{color:#1b3b73}
   .callout{
     margin-top:14px;background:var(--warn-soft);border:1px solid #f0dfb8;border-radius:14px;padding:14px 16px;
   }
@@ -75,6 +79,7 @@
 
   <header class="top">
     <span class="badge">خمسة مشاريع جاهزة الآن</span>
+    <span class="badge offer-badge">عرض آخر السنة</span>
     <h1>مشاريع أردوينو جاهزة للتسليم</h1>
     <p class="intro">خمسة مشاريع متحكمات كاملة: كل واحد فيه دائرة تعمل على محاكي Tinkercad بدون أي قطع إلكترونية، وكود مشروح بالعربي، وتقرير وورد، ودليل عربي بأسئلة المناقشة، وعرض PowerPoint. تقدر تجرب الدائرة من اللينك قبل ما تدفع.</p>
   </header>
@@ -103,15 +108,16 @@
     <h2>السعر</h2>
     <div class="card">
       <div class="facts">
-        <div class="fact"><span class="k">المشروع الواحد</span><span class="v">150 جنيه مصري</span></div>
-        <div class="fact"><span class="k">الخمسة مشاريع مع بعض</span><span class="v">450 جنيه مصري</span></div>
+        <div class="fact"><span class="k">المشروع الواحد</span><span class="v">50 جنيه مصري <s>150</s></span></div>
+        <div class="fact"><span class="k">الخمسة مشاريع مع بعض</span><span class="v">200 جنيه مصري <s>450</s></span></div>
         <div class="fact"><span class="k">طريقة الدفع</span><span class="v">إنستاباي أو فودافون كاش</span></div>
         <div class="fact"><span class="k">التسليم</span><span class="v">ملف مضغوط كامل على واتساب بعد الدفع مباشرة</span></div>
         <div class="fact"><span class="k">التجربة</span><span class="v">لينك المحاكاة مفتوح، جرّب المشروع قبل ما تدفع</span></div>
       </div>
+      <p class="offer"><b>عرض آخر السنة:</b> الأسعار دي مخفّضة لفترة محدودة وبترجع لسعرها القديم بعد كده.</p>
       <div class="callout">
         <strong>كل الخمسة جاهزين فعلاً</strong>
-        <p>مفيش حاجة «قيد التنفيذ»: الخمس دوائر مبنيّة ومختبَرة على Tinkercad، وكل ملفاتها موجودة. لو اشتريت المشروع الواحد بـ150 جنيه بتاخد ملفاته كاملة، ولو عايز الخمسة بـ450 جنيه بتاخد الخمس ملفات مرة واحدة.</p>
+        <p>مفيش حاجة «قيد التنفيذ»: الخمس دوائر مبنيّة ومختبَرة على Tinkercad، وكل ملفاتها موجودة. لو اشتريت المشروع الواحد بـ50 جنيه بتاخد ملفاته كاملة، ولو عايز الخمسة بـ200 جنيه بتاخد الخمس ملفات مرة واحدة.</p>
       </div>
     </div>
   </section>
@@ -120,7 +126,7 @@
     <h2>المشاريع الخمسة</h2>
 
     <article class="proj">
-      <div class="head"><span class="num">1.</span><h3>بوابة موقف سيارات ذكية</h3><span class="pill price">150 جنيه</span></div>
+      <div class="head"><span class="num">1.</span><h3>بوابة موقف سيارات ذكية</h3><span class="pill price">50 جنيه</span></div>
       <p>حساس مسافة HC-SR04 + سيرفو + شاشة LCD + جرس. تفتح تلقائياً لو فيه مكان وتَرفض لو الموقف كامل.</p>
       <a href="https://www.tinkercad.com/things/hnbXU9N4gwy" target="_blank" rel="noopener">جرّب الدائرة على Tinkercad ←</a>
     </article>
